@@ -1,0 +1,26 @@
+Supplier Code,Supplier Name,Description,Classification Code,PhilGeps,FFEDIS,NDA LTO,FDA LTO,Production Type Code,Pasteurizer,Number of Pasteurizers,Type of pasteurizer code,Capacity of Pasteurizer,Unit code,Total Pasteurizer Capacity,Homogenizer,Kitchen type - Capacity per batch,Fill-Seal Machine pouch,Capacity of Fill-seal machine,Unit Code,Fill-Seal Machine bottle,Manual Sealing - Capacity per hour,Unit Code,Batches per shift,Shifts per day,Production days in a week,Number of QC officers,Delivery Code,Average Raw Milk Acceptance per day,Raw milk allotmement for MFP per day,Number of Cooperative,Number Member,Number Farmworker,Number Plantworker,Number Oncall
+,,,"Cooperative
+Private
+LGU
+NGA
+SUC","1-Yes
+0-No","1-Yes
+0-No","1-Yes
+0-No","1-Yes
+0-No",,"1-Yes
+0-No",Number 0 - 999,,Number 0 - 99999,"L
+ml
+hr",in Liters,"1-Yes
+0-No",,"1-Yes
+0-No",Rated capacity per hour,"L
+ml
+hr","1-Yes
+0-No",Number 0 - 9999,"L
+ml
+hr",Number 0 - 5,Number 0 - 5,Number 0 - 7,Number 0 -9999,,Number 0 - 99999,Number 0 - 99999,Number 0 - 9999,Number 0 - 9999,Number 0 - 9999,Number 0 - 9999,Number 0 - 9999
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ACSPC,ACES Philippine producers Corporation,ACSPC description,Private,0,0,0,0,PLANT,1,10,PHE,2000,hr,890,1,description,1,1000,hr,0,20,,5,2,7,1,TRCK,10000,20000,10,10,10,10,10
+ACOT,Agriculture Cooperative of Tigaon,ACOT description,LGU,1,1,0,1,PLANT,1,9,PHE,2000,hr,890,0,description,0,1000,hr,0,20,,5,2,7,1,TRCK,10000,20000,10,10,10,10,10
+ADFMC,Albay Dairy Farmers Multipurpose Cooperative,ADFMC description,Cooperative,0,1,0,1,PLANT,0,8,PHE,2000,hr,890,0,description,0,1000,hr,0,20,,5,2,7,1,TRCK,10000,20000,10,10,10,10,10
+AMLINC,"AMOIL, INCORPORATED",AMLINC description,Private,1,1,1,1,PLANT,1,7,PHE,2000,hr,890,1,description,1,1000,hr,0,20,,5,2,7,1,TRCK,10000,20000,10,10,10,10,10
+ARNF,Arapal Nature Farm,ARNF description,SUC,1,1,1,1,PLANT,1,1,PHE,2000,hr,890,1,description,1,1000,hr,0,20,,5,2,7,1,TRCK,10000,20000,10,10,10,10,10
